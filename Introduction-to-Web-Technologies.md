@@ -239,7 +239,7 @@
         ::Scripting language that can manipulate the information held in database and generate Web pages dynamically each time the content is requested by browser.
         ::Other packages are also included like phpMyAdmin which provides a GUI for database manager.
 
-Some of the bundle servers are: 
-LAMP:Linux, Apache, Mysql, PHP. 
-SAMP:Solaris, Apache, Mysql, PHP.
-MAMP:Mac OS, Apache, Mysql, PHP.
+## Some of the bundle servers are: 
+### LAMP:Linux, Apache, Mysql, PHP. 
+### SAMP:Solaris, Apache, Mysql, PHP.
+### MAMP:Mac OS, Apache, Mysql, PHP.
