@@ -268,5 +268,3 @@ Part 2 Introduction to HTML
     <p>My first paragraph.</p> 
     </body> 
     </html>
-
-page 24 pdf
